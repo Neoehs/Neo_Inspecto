@@ -1,0 +1,11 @@
+D:\Gobi\NeoInspecto\Web_Api\Neo_Inspecto.Sql\bin\Debug\net10.0\Neo_Inspecto.Sql.deps.json
+D:\Gobi\NeoInspecto\Web_Api\Neo_Inspecto.Sql\bin\Debug\net10.0\Neo_Inspecto.Sql.dll
+D:\Gobi\NeoInspecto\Web_Api\Neo_Inspecto.Sql\bin\Debug\net10.0\Neo_Inspecto.Sql.pdb
+D:\Gobi\NeoInspecto\Web_Api\Neo_Inspecto.Sql\obj\Debug\net10.0\Neo_Inspecto.Sql.GeneratedMSBuildEditorConfig.editorconfig
+D:\Gobi\NeoInspecto\Web_Api\Neo_Inspecto.Sql\obj\Debug\net10.0\Neo_Inspecto.Sql.AssemblyInfoInputs.cache
+D:\Gobi\NeoInspecto\Web_Api\Neo_Inspecto.Sql\obj\Debug\net10.0\Neo_Inspecto.Sql.AssemblyInfo.cs
+D:\Gobi\NeoInspecto\Web_Api\Neo_Inspecto.Sql\obj\Debug\net10.0\Neo_Inspecto.Sql.csproj.CoreCompileInputs.cache
+D:\Gobi\NeoInspecto\Web_Api\Neo_Inspecto.Sql\obj\Debug\net10.0\Neo_Inspecto.Sql.dll
+D:\Gobi\NeoInspecto\Web_Api\Neo_Inspecto.Sql\obj\Debug\net10.0\refint\Neo_Inspecto.Sql.dll
+D:\Gobi\NeoInspecto\Web_Api\Neo_Inspecto.Sql\obj\Debug\net10.0\Neo_Inspecto.Sql.pdb
+D:\Gobi\NeoInspecto\Web_Api\Neo_Inspecto.Sql\obj\Debug\net10.0\ref\Neo_Inspecto.Sql.dll

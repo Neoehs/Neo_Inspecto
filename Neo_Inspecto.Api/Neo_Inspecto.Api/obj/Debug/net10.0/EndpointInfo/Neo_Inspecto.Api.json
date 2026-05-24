@@ -1,0 +1,2195 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "Neo Inspecto API",
+    "description": "Neo Inspecto API developed using ASP.NET Core 10.0, Dapper, JWT Authentication, Hangfire, and Clean Architecture.",
+    "contact": {
+      "name": "Developer - Gobicsk",
+      "email": "gobinath.r@ardhas.com"
+    },
+    "version": "v1"
+  },
+  "paths": {
+    "/api/AccountM/Login": {
+      "post": {
+        "tags": [
+          "AccountM"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LoginRequestDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LoginRequestDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/LoginRequestDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/StringApiResponse"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StringApiResponse"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StringApiResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/AccountM/UserRegister": {
+      "post": {
+        "tags": [
+          "AccountM"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RegisterDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RegisterDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/RegisterDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/StringApiResponse"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StringApiResponse"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StringApiResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/AccountM/OtpVerification": {
+      "post": {
+        "tags": [
+          "AccountM"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SingupOtpDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SingupOtpDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/SingupOtpDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/LoginResponseDtoApiResponse"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/LoginResponseDtoApiResponse"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/LoginResponseDtoApiResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/AccountM/UserGetById/{id}": {
+      "get": {
+        "tags": [
+          "AccountM"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/UserRegisterModelApiResponse"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UserRegisterModelApiResponse"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UserRegisterModelApiResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/AccountM/UserProfileUpdate": {
+      "put": {
+        "tags": [
+          "AccountM"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UserRegisterModel"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UserRegisterModel"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/UserRegisterModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/StringApiResponse"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StringApiResponse"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StringApiResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/AccountM/UserVerification": {
+      "post": {
+        "tags": [
+          "AccountM"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LoginRequestDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LoginRequestDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/LoginRequestDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/StringApiResponse"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StringApiResponse"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StringApiResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/AccountM/ForgotPassword": {
+      "post": {
+        "tags": [
+          "AccountM"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LoginRequestDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LoginRequestDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/LoginRequestDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/StringApiResponse"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StringApiResponse"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StringApiResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/AccountM/ChangePassword": {
+      "post": {
+        "tags": [
+          "AccountM"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LoginRequestDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LoginRequestDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/LoginRequestDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/StringApiResponse"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StringApiResponse"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StringApiResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/AccountM/UserFCMTokenUpdate": {
+      "put": {
+        "tags": [
+          "AccountM"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UserFCMTokenDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UserFCMTokenDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/UserFCMTokenDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/StringApiResponse"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StringApiResponse"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StringApiResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/AccountM/UserMemberVerification": {
+      "post": {
+        "tags": [
+          "AccountM"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UserRegisterModel"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UserRegisterModel"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/UserRegisterModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/StringApiResponse"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StringApiResponse"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StringApiResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/AccountM/UsersTeamGetbyId/{Owner_Register_Id}": {
+      "get": {
+        "tags": [
+          "AccountM"
+        ],
+        "parameters": [
+          {
+            "name": "Owner_Register_Id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/UserTeamDtoListApiResponse"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UserTeamDtoListApiResponse"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UserTeamDtoListApiResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/AccountM/UsersNotificationCountList/{Register_Id}": {
+      "get": {
+        "tags": [
+          "AccountM"
+        ],
+        "parameters": [
+          {
+            "name": "Register_Id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/Web_Bell_NotificationListApiResponse"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Web_Bell_NotificationListApiResponse"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Web_Bell_NotificationListApiResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/AccountM/UserReadNotificationUpdate": {
+      "put": {
+        "tags": [
+          "AccountM"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Web_Bell_Notification"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Web_Bell_Notification"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/Web_Bell_Notification"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/StringApiResponse"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StringApiResponse"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StringApiResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Country/GetAll": {
+      "get": {
+        "tags": [
+          "Country"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/CountryDtoListApiResponse"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CountryDtoListApiResponse"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CountryDtoListApiResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Country/GetById/{id}": {
+      "get": {
+        "tags": [
+          "Country"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/CountryDtoApiResponse"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CountryDtoApiResponse"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CountryDtoApiResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Country/Add": {
+      "post": {
+        "tags": [
+          "Country"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CountryDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CountryDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/CountryDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/StringApiResponse"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StringApiResponse"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StringApiResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Country/Update": {
+      "put": {
+        "tags": [
+          "Country"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CountryDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CountryDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/CountryDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/StringApiResponse"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StringApiResponse"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StringApiResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Country/Delete/{id}": {
+      "delete": {
+        "tags": [
+          "Country"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/StringApiResponse"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StringApiResponse"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StringApiResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/ExcelUpload/UploadRegisterExcel/UploadRegisterExcel": {
+      "post": {
+        "tags": [
+          "ExcelUpload"
+        ],
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "file": {
+                    "type": "string",
+                    "format": "binary"
+                  }
+                }
+              },
+              "encoding": {
+                "file": {
+                  "style": "form"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Invitation/accept/{token}": {
+      "get": {
+        "tags": [
+          "Invitation"
+        ],
+        "parameters": [
+          {
+            "name": "token",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Invitation/reject/{token}": {
+      "get": {
+        "tags": [
+          "Invitation"
+        ],
+        "parameters": [
+          {
+            "name": "token",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/MastersM/FileUpload": {
+      "post": {
+        "tags": [
+          "MastersM"
+        ],
+        "parameters": [
+          {
+            "name": "Module_Name",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "formFiles": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "format": "binary"
+                    }
+                  }
+                }
+              },
+              "encoding": {
+                "formFiles": {
+                  "style": "form"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/MastersM/Role_GetAll": {
+      "get": {
+        "tags": [
+          "MastersM"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/RoleMasterListApiResponse"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RoleMasterListApiResponse"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RoleMasterListApiResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/MastersM/Industry_GetAll": {
+      "get": {
+        "tags": [
+          "MastersM"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/IndustryMasterListApiResponse"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/IndustryMasterListApiResponse"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/IndustryMasterListApiResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/MastersM/Standard_GetAll": {
+      "get": {
+        "tags": [
+          "MastersM"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/StandardMasterListApiResponse"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StandardMasterListApiResponse"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StandardMasterListApiResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/MastersM/SubscriptionPlan_GetAll": {
+      "get": {
+        "tags": [
+          "MastersM"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/SubscriptionPlanModelListApiResponse"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SubscriptionPlanModelListApiResponse"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SubscriptionPlanModelListApiResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/MastersM/SubscriptionPlan_GetbyId/{id}": {
+      "get": {
+        "tags": [
+          "MastersM"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/SubscriptionPlanModelApiResponse"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SubscriptionPlanModelApiResponse"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SubscriptionPlanModelApiResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/MastersM/AddRoleM": {
+      "post": {
+        "tags": [
+          "MastersM"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RoleMaster"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RoleMaster"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/RoleMaster"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/StringApiResponse"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StringApiResponse"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StringApiResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/MastersM/AddIndustryeM": {
+      "post": {
+        "tags": [
+          "MastersM"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/IndustryMaster"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/IndustryMaster"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/IndustryMaster"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/StringApiResponse"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StringApiResponse"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StringApiResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/MastersM/AddStandardM": {
+      "post": {
+        "tags": [
+          "MastersM"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/StandardMaster"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/StandardMaster"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/StandardMaster"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/StringApiResponse"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StringApiResponse"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StringApiResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "CountryDto": {
+        "type": "object",
+        "properties": {
+          "Action": {
+            "type": "string",
+            "nullable": true
+          },
+          "Unique_Id": {
+            "type": "string",
+            "nullable": true
+          },
+          "Description": {
+            "type": "string",
+            "nullable": true
+          },
+          "Status": {
+            "type": "string",
+            "nullable": true
+          },
+          "IsActive": {
+            "type": "string",
+            "nullable": true
+          },
+          "Created_Date": {
+            "type": "string",
+            "nullable": true
+          },
+          "Updated_Date": {
+            "type": "string",
+            "nullable": true
+          },
+          "Created_By": {
+            "type": "string",
+            "nullable": true
+          },
+          "Updated_By": {
+            "type": "string",
+            "nullable": true
+          },
+          "Remarks": {
+            "type": "string",
+            "nullable": true
+          },
+          "Role_Id": {
+            "type": "string",
+            "nullable": true
+          },
+          "Module_Name": {
+            "type": "string",
+            "nullable": true
+          },
+          "Hyper_Link": {
+            "type": "string",
+            "nullable": true
+          },
+          "Schedule_Type_Id": {
+            "type": "string",
+            "nullable": true
+          },
+          "Mail_Remarks": {
+            "type": "string",
+            "format": "byte",
+            "nullable": true
+          },
+          "Country_Id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "Country_Name": {
+            "type": "string",
+            "nullable": true
+          },
+          "Country_Code": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "CountryDtoApiResponse": {
+        "type": "object",
+        "properties": {
+          "Status_Code": {
+            "type": "string",
+            "nullable": true
+          },
+          "Success": {
+            "type": "boolean"
+          },
+          "Message": {
+            "type": "string",
+            "nullable": true
+          },
+          "Result": {
+            "$ref": "#/components/schemas/CountryDto"
+          }
+        },
+        "additionalProperties": false
+      },
+      "CountryDtoListApiResponse": {
+        "type": "object",
+        "properties": {
+          "Status_Code": {
+            "type": "string",
+            "nullable": true
+          },
+          "Success": {
+            "type": "boolean"
+          },
+          "Message": {
+            "type": "string",
+            "nullable": true
+          },
+          "Result": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/CountryDto"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "IndustryMaster": {
+        "type": "object",
+        "properties": {
+          "Action": {
+            "type": "string",
+            "nullable": true
+          },
+          "Unique_Id": {
+            "type": "string",
+            "nullable": true
+          },
+          "Description": {
+            "type": "string",
+            "nullable": true
+          },
+          "Status": {
+            "type": "string",
+            "nullable": true
+          },
+          "IsActive": {
+            "type": "string",
+            "nullable": true
+          },
+          "Created_Date": {
+            "type": "string",
+            "nullable": true
+          },
+          "Updated_Date": {
+            "type": "string",
+            "nullable": true
+          },
+          "Created_By": {
+            "type": "string",
+            "nullable": true
+          },
+          "Updated_By": {
+            "type": "string",
+            "nullable": true
+          },
+          "Remarks": {
+            "type": "string",
+            "nullable": true
+          },
+          "Role_Id": {
+            "type": "string",
+            "nullable": true
+          },
+          "Module_Name": {
+            "type": "string",
+            "nullable": true
+          },
+          "Hyper_Link": {
+            "type": "string",
+            "nullable": true
+          },
+          "Schedule_Type_Id": {
+            "type": "string",
+            "nullable": true
+          },
+          "Mail_Remarks": {
+            "type": "string",
+            "format": "byte",
+            "nullable": true
+          },
+          "IndustryM_Id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "Industry_Name": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "IndustryMasterListApiResponse": {
+        "type": "object",
+        "properties": {
+          "Status_Code": {
+            "type": "string",
+            "nullable": true
+          },
+          "Success": {
+            "type": "boolean"
+          },
+          "Message": {
+            "type": "string",
+            "nullable": true
+          },
+          "Result": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/IndustryMaster"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "LoginRequestDto": {
+        "type": "object",
+        "properties": {
+          "Email_Id": {
+            "type": "string",
+            "nullable": true
+          },
+          "Password": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "LoginResponseDto": {
+        "type": "object",
+        "properties": {
+          "Token": {
+            "type": "string",
+            "nullable": true
+          },
+          "Register_Id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "Full_Name": {
+            "type": "string",
+            "nullable": true
+          },
+          "Email_Id": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "LoginResponseDtoApiResponse": {
+        "type": "object",
+        "properties": {
+          "Status_Code": {
+            "type": "string",
+            "nullable": true
+          },
+          "Success": {
+            "type": "boolean"
+          },
+          "Message": {
+            "type": "string",
+            "nullable": true
+          },
+          "Result": {
+            "$ref": "#/components/schemas/LoginResponseDto"
+          }
+        },
+        "additionalProperties": false
+      },
+      "RegisterDto": {
+        "type": "object",
+        "properties": {
+          "Action": {
+            "type": "string",
+            "nullable": true
+          },
+          "Unique_Id": {
+            "type": "string",
+            "nullable": true
+          },
+          "Description": {
+            "type": "string",
+            "nullable": true
+          },
+          "Status": {
+            "type": "string",
+            "nullable": true
+          },
+          "IsActive": {
+            "type": "string",
+            "nullable": true
+          },
+          "Created_Date": {
+            "type": "string",
+            "nullable": true
+          },
+          "Updated_Date": {
+            "type": "string",
+            "nullable": true
+          },
+          "Created_By": {
+            "type": "string",
+            "nullable": true
+          },
+          "Updated_By": {
+            "type": "string",
+            "nullable": true
+          },
+          "Remarks": {
+            "type": "string",
+            "nullable": true
+          },
+          "Role_Id": {
+            "type": "string",
+            "nullable": true
+          },
+          "Module_Name": {
+            "type": "string",
+            "nullable": true
+          },
+          "Hyper_Link": {
+            "type": "string",
+            "nullable": true
+          },
+          "Schedule_Type_Id": {
+            "type": "string",
+            "nullable": true
+          },
+          "Mail_Remarks": {
+            "type": "string",
+            "format": "byte",
+            "nullable": true
+          },
+          "Register_Id": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "Full_Name": {
+            "type": "string",
+            "nullable": true
+          },
+          "Email_Id": {
+            "type": "string",
+            "nullable": true
+          },
+          "Password": {
+            "type": "string",
+            "nullable": true
+          },
+          "is_SSO": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "RoleMaster": {
+        "type": "object",
+        "properties": {
+          "Action": {
+            "type": "string",
+            "nullable": true
+          },
+          "Unique_Id": {
+            "type": "string",
+            "nullable": true
+          },
+          "Description": {
+            "type": "string",
+            "nullable": true
+          },
+          "Status": {
+            "type": "string",
+            "nullable": true
+          },
+          "IsActive": {
+            "type": "string",
+            "nullable": true
+          },
+          "Created_Date": {
+            "type": "string",
+            "nullable": true
+          },
+          "Updated_Date": {
+            "type": "string",
+            "nullable": true
+          },
+          "Created_By": {
+            "type": "string",
+            "nullable": true
+          },
+          "Updated_By": {
+            "type": "string",
+            "nullable": true
+          },
+          "Remarks": {
+            "type": "string",
+            "nullable": true
+          },
+          "Role_Id": {
+            "type": "string",
+            "nullable": true
+          },
+          "Module_Name": {
+            "type": "string",
+            "nullable": true
+          },
+          "Hyper_Link": {
+            "type": "string",
+            "nullable": true
+          },
+          "Schedule_Type_Id": {
+            "type": "string",
+            "nullable": true
+          },
+          "Mail_Remarks": {
+            "type": "string",
+            "format": "byte",
+            "nullable": true
+          },
+          "RoleM_Id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "Role_Name": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "RoleMasterListApiResponse": {
+        "type": "object",
+        "properties": {
+          "Status_Code": {
+            "type": "string",
+            "nullable": true
+          },
+          "Success": {
+            "type": "boolean"
+          },
+          "Message": {
+            "type": "string",
+            "nullable": true
+          },
+          "Result": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/RoleMaster"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "SingupOtpDto": {
+        "type": "object",
+        "properties": {
+          "Email_Id": {
+            "type": "string",
+            "nullable": true
+          },
+          "Email_OTP": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "StandardMaster": {
+        "type": "object",
+        "properties": {
+          "Action": {
+            "type": "string",
+            "nullable": true
+          },
+          "Unique_Id": {
+            "type": "string",
+            "nullable": true
+          },
+          "Description": {
+            "type": "string",
+            "nullable": true
+          },
+          "Status": {
+            "type": "string",
+            "nullable": true
+          },
+          "IsActive": {
+            "type": "string",
+            "nullable": true
+          },
+          "Created_Date": {
+            "type": "string",
+            "nullable": true
+          },
+          "Updated_Date": {
+            "type": "string",
+            "nullable": true
+          },
+          "Created_By": {
+            "type": "string",
+            "nullable": true
+          },
+          "Updated_By": {
+            "type": "string",
+            "nullable": true
+          },
+          "Remarks": {
+            "type": "string",
+            "nullable": true
+          },
+          "Role_Id": {
+            "type": "string",
+            "nullable": true
+          },
+          "Module_Name": {
+            "type": "string",
+            "nullable": true
+          },
+          "Hyper_Link": {
+            "type": "string",
+            "nullable": true
+          },
+          "Schedule_Type_Id": {
+            "type": "string",
+            "nullable": true
+          },
+          "Mail_Remarks": {
+            "type": "string",
+            "format": "byte",
+            "nullable": true
+          },
+          "StandardM_Id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "Standard_Name": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "StandardMasterListApiResponse": {
+        "type": "object",
+        "properties": {
+          "Status_Code": {
+            "type": "string",
+            "nullable": true
+          },
+          "Success": {
+            "type": "boolean"
+          },
+          "Message": {
+            "type": "string",
+            "nullable": true
+          },
+          "Result": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/StandardMaster"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "StringApiResponse": {
+        "type": "object",
+        "properties": {
+          "Status_Code": {
+            "type": "string",
+            "nullable": true
+          },
+          "Success": {
+            "type": "boolean"
+          },
+          "Message": {
+            "type": "string",
+            "nullable": true
+          },
+          "Result": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "SubscriptionPlanModel": {
+        "type": "object",
+        "properties": {
+          "Subscription_Plan_Id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "Plan_Name": {
+            "type": "string",
+            "nullable": true
+          },
+          "Plan_Code": {
+            "type": "string",
+            "nullable": true
+          },
+          "Product_Type": {
+            "type": "string",
+            "nullable": true
+          },
+          "User_Limit": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "Price": {
+            "type": "number",
+            "format": "double"
+          },
+          "Duration_Type": {
+            "type": "string",
+            "nullable": true
+          },
+          "Duration_Days": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "Features": {
+            "type": "string",
+            "nullable": true
+          },
+          "Is_AI_Enabled": {
+            "type": "boolean"
+          },
+          "Is_Customization_Allowed": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": false
+      },
+      "SubscriptionPlanModelApiResponse": {
+        "type": "object",
+        "properties": {
+          "Status_Code": {
+            "type": "string",
+            "nullable": true
+          },
+          "Success": {
+            "type": "boolean"
+          },
+          "Message": {
+            "type": "string",
+            "nullable": true
+          },
+          "Result": {
+            "$ref": "#/components/schemas/SubscriptionPlanModel"
+          }
+        },
+        "additionalProperties": false
+      },
+      "SubscriptionPlanModelListApiResponse": {
+        "type": "object",
+        "properties": {
+          "Status_Code": {
+            "type": "string",
+            "nullable": true
+          },
+          "Success": {
+            "type": "boolean"
+          },
+          "Message": {
+            "type": "string",
+            "nullable": true
+          },
+          "Result": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/SubscriptionPlanModel"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "UserFCMTokenDto": {
+        "type": "object",
+        "properties": {
+          "Email_Id": {
+            "type": "string",
+            "nullable": true
+          },
+          "FCMToken": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "UserRegisterModel": {
+        "type": "object",
+        "properties": {
+          "Register_Id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "Full_Name": {
+            "type": "string",
+            "nullable": true
+          },
+          "Email_Id": {
+            "type": "string",
+            "nullable": true
+          },
+          "Created_By": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "Country_Id": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "Phone_Number": {
+            "type": "string",
+            "nullable": true
+          },
+          "Subscription_Plan_Id": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "Role_Id": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "Industry_Id": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "Standard_Id": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "Company_Logo": {
+            "type": "string",
+            "nullable": true
+          },
+          "Company_Name": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "UserRegisterModelApiResponse": {
+        "type": "object",
+        "properties": {
+          "Status_Code": {
+            "type": "string",
+            "nullable": true
+          },
+          "Success": {
+            "type": "boolean"
+          },
+          "Message": {
+            "type": "string",
+            "nullable": true
+          },
+          "Result": {
+            "$ref": "#/components/schemas/UserRegisterModel"
+          }
+        },
+        "additionalProperties": false
+      },
+      "UserTeamDto": {
+        "type": "object",
+        "properties": {
+          "Team_Id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "Owner_Register_Id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "Member_Register_Id": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "Member_Email": {
+            "type": "string",
+            "nullable": true
+          },
+          "Member_Name": {
+            "type": "string",
+            "nullable": true
+          },
+          "Member_Role": {
+            "type": "string",
+            "nullable": true
+          },
+          "Invitation_Status": {
+            "type": "string",
+            "nullable": true
+          },
+          "Is_Active": {
+            "type": "boolean"
+          },
+          "Created_By": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "Created_Date": {
+            "type": "string",
+            "format": "date-time"
+          }
+        },
+        "additionalProperties": false
+      },
+      "UserTeamDtoListApiResponse": {
+        "type": "object",
+        "properties": {
+          "Status_Code": {
+            "type": "string",
+            "nullable": true
+          },
+          "Success": {
+            "type": "boolean"
+          },
+          "Message": {
+            "type": "string",
+            "nullable": true
+          },
+          "Result": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/UserTeamDto"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "Web_Bell_Notification": {
+        "type": "object",
+        "properties": {
+          "ANS_Bell_Notification_ID": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "ANS_UserMobile": {
+            "type": "string",
+            "nullable": true
+          },
+          "ANS_SendFlag": {
+            "type": "string",
+            "nullable": true
+          },
+          "ANS_CreatedDateTime": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "ANS_Content_Title": {
+            "type": "string",
+            "nullable": true
+          },
+          "ANS_Content_Title_Description": {
+            "type": "string",
+            "nullable": true
+          },
+          "ANS_Content_For": {
+            "type": "string",
+            "nullable": true
+          },
+          "ANS_Event_From": {
+            "type": "string",
+            "nullable": true
+          },
+          "ANS_Read_Status": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "ANS_Login_User_Id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "ANS_Hyper_Link": {
+            "type": "string",
+            "nullable": true
+          },
+          "Notification_Date": {
+            "type": "string",
+            "nullable": true
+          },
+          "Notification_Count": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "Web_Bell_NotificationListApiResponse": {
+        "type": "object",
+        "properties": {
+          "Status_Code": {
+            "type": "string",
+            "nullable": true
+          },
+          "Success": {
+            "type": "boolean"
+          },
+          "Message": {
+            "type": "string",
+            "nullable": true
+          },
+          "Result": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Web_Bell_Notification"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "securitySchemes": {
+      "Bearer": {
+        "type": "http",
+        "description": "Enter JWT Token",
+        "scheme": "bearer",
+        "bearerFormat": "JWT"
+      }
+    }
+  },
+  "security": [
+    {
+      "Bearer": [ ]
+    }
+  ]
+}

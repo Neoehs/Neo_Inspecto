@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "ZonZTBXK9wA=",
+  "success": true,
+  "projectFilePath": "D:\\Gobi\\NeoInspecto\\Web_Api\\Neo_Inspecto.Api\\Neo_Inspecto.Application\\Neo_Inspecto.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\.Net Developer\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.1\\microsoft.aspnetcore.openapi.10.0.1.nupkg.sha512",
+    "C:\\Users\\.Net Developer\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

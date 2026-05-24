@@ -1,0 +1,309 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Gobi\\NeoInspecto\\Web_Api\\Neo_Inspecto.Api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{85D56AD4-7447-F93C-2A54-1077C183909A}|Neo_Inspecto.Api\\Neo_Inspecto.Api.csproj|d:\\gobi\\neoinspecto\\web_api\\neo_inspecto.api\\neo_inspecto.api\\controllers\\accountmcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85D56AD4-7447-F93C-2A54-1077C183909A}|Neo_Inspecto.Api\\Neo_Inspecto.Api.csproj|solutionrelative:neo_inspecto.api\\controllers\\accountmcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D0716D6-6F2F-0F2A-0A7B-40EDF34DA060}|..\\Neo_Inspecto.Infrastructure\\Neo_Inspecto.Infrastructure.csproj|d:\\gobi\\neoinspecto\\web_api\\neo_inspecto.infrastructure\\repository\\accountmrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30E1F58C-7CDA-4C22-AD1A-434D90B8CA27}|..\\Neo_Inspecto.Application\\Neo_Inspecto.Application.csproj|d:\\gobi\\neoinspecto\\web_api\\neo_inspecto.application\\interfaces\\iaccountmrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D0716D6-6F2F-0F2A-0A7B-40EDF34DA060}|..\\Neo_Inspecto.Infrastructure\\Neo_Inspecto.Infrastructure.csproj|d:\\gobi\\neoinspecto\\web_api\\neo_inspecto.infrastructure\\repository\\mastersmrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB572217-F01E-B822-990B-D5E42C4E7B93}|..\\Neo_Inspecto.Core\\Neo_Inspecto.Core.csproj|d:\\gobi\\neoinspecto\\web_api\\neo_inspecto.core\\entities\\mail\\mail_notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB572217-F01E-B822-990B-D5E42C4E7B93}|..\\Neo_Inspecto.Core\\Neo_Inspecto.Core.csproj|d:\\gobi\\neoinspecto\\web_api\\neo_inspecto.core\\entities\\accountsmaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D0716D6-6F2F-0F2A-0A7B-40EDF34DA060}|..\\Neo_Inspecto.Infrastructure\\Neo_Inspecto.Infrastructure.csproj|d:\\gobi\\neoinspecto\\web_api\\neo_inspecto.infrastructure\\repository\\firebase\\firebasenotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB572217-F01E-B822-990B-D5E42C4E7B93}|..\\Neo_Inspecto.Core\\Neo_Inspecto.Core.csproj|d:\\gobi\\neoinspecto\\web_api\\neo_inspecto.core\\entities\\notification\\mobilenotification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85D56AD4-7447-F93C-2A54-1077C183909A}|Neo_Inspecto.Api\\Neo_Inspecto.Api.csproj|d:\\gobi\\neoinspecto\\web_api\\neo_inspecto.api\\neo_inspecto.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85D56AD4-7447-F93C-2A54-1077C183909A}|Neo_Inspecto.Api\\Neo_Inspecto.Api.csproj|solutionrelative:neo_inspecto.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85D56AD4-7447-F93C-2A54-1077C183909A}|Neo_Inspecto.Api\\Neo_Inspecto.Api.csproj|d:\\gobi\\neoinspecto\\web_api\\neo_inspecto.api\\neo_inspecto.api\\controllers\\mastersmcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85D56AD4-7447-F93C-2A54-1077C183909A}|Neo_Inspecto.Api\\Neo_Inspecto.Api.csproj|solutionrelative:neo_inspecto.api\\controllers\\mastersmcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30E1F58C-7CDA-4C22-AD1A-434D90B8CA27}|..\\Neo_Inspecto.Application\\Neo_Inspecto.Application.csproj|d:\\gobi\\neoinspecto\\web_api\\neo_inspecto.application\\interfaces\\imastersmrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30E1F58C-7CDA-4C22-AD1A-434D90B8CA27}|..\\Neo_Inspecto.Application\\Neo_Inspecto.Application.csproj|d:\\gobi\\neoinspecto\\web_api\\neo_inspecto.application\\interfaces\\icountrymaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85D56AD4-7447-F93C-2A54-1077C183909A}|Neo_Inspecto.Api\\Neo_Inspecto.Api.csproj|d:\\gobi\\neoinspecto\\web_api\\neo_inspecto.api\\neo_inspecto.api\\controllers\\invitationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85D56AD4-7447-F93C-2A54-1077C183909A}|Neo_Inspecto.Api\\Neo_Inspecto.Api.csproj|solutionrelative:neo_inspecto.api\\controllers\\invitationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D0716D6-6F2F-0F2A-0A7B-40EDF34DA060}|..\\Neo_Inspecto.Infrastructure\\Neo_Inspecto.Infrastructure.csproj|d:\\gobi\\neoinspecto\\web_api\\neo_inspecto.infrastructure\\repository\\invitationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30E1F58C-7CDA-4C22-AD1A-434D90B8CA27}|..\\Neo_Inspecto.Application\\Neo_Inspecto.Application.csproj|d:\\gobi\\neoinspecto\\web_api\\neo_inspecto.application\\interfaces\\iinvitationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D0716D6-6F2F-0F2A-0A7B-40EDF34DA060}|..\\Neo_Inspecto.Infrastructure\\Neo_Inspecto.Infrastructure.csproj|d:\\gobi\\neoinspecto\\web_api\\neo_inspecto.infrastructure\\repository\\mailservicerepo\\mailservicerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85D56AD4-7447-F93C-2A54-1077C183909A}|Neo_Inspecto.Api\\Neo_Inspecto.Api.csproj|d:\\gobi\\neoinspecto\\web_api\\neo_inspecto.api\\neo_inspecto.api\\firebase\\firebase.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{85D56AD4-7447-F93C-2A54-1077C183909A}|Neo_Inspecto.Api\\Neo_Inspecto.Api.csproj|solutionrelative:neo_inspecto.api\\firebase\\firebase.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 14,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Mail_Notification.cs",
+              "DocumentMoniker": "D:\\Gobi\\NeoInspecto\\Web_Api\\Neo_Inspecto.Core\\Entities\\Mail\\Mail_Notification.cs",
+              "RelativeDocumentMoniker": "..\\Neo_Inspecto.Core\\Entities\\Mail\\Mail_Notification.cs",
+              "ToolTip": "D:\\Gobi\\NeoInspecto\\Web_Api\\Neo_Inspecto.Core\\Entities\\Mail\\Mail_Notification.cs",
+              "RelativeToolTip": "..\\Neo_Inspecto.Core\\Entities\\Mail\\Mail_Notification.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAADwvxUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T13:01:41.179Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ICountryMaster.cs",
+              "DocumentMoniker": "D:\\Gobi\\NeoInspecto\\Web_Api\\Neo_Inspecto.Application\\Interfaces\\ICountryMaster.cs",
+              "RelativeDocumentMoniker": "..\\Neo_Inspecto.Application\\Interfaces\\ICountryMaster.cs",
+              "ToolTip": "D:\\Gobi\\NeoInspecto\\Web_Api\\Neo_Inspecto.Application\\Interfaces\\ICountryMaster.cs",
+              "RelativeToolTip": "..\\Neo_Inspecto.Application\\Interfaces\\ICountryMaster.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T09:46:55.409Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MastersMController.cs",
+              "DocumentMoniker": "D:\\Gobi\\NeoInspecto\\Web_Api\\Neo_Inspecto.Api\\Neo_Inspecto.Api\\Controllers\\MastersMController.cs",
+              "RelativeDocumentMoniker": "Neo_Inspecto.Api\\Controllers\\MastersMController.cs",
+              "ToolTip": "D:\\Gobi\\NeoInspecto\\Web_Api\\Neo_Inspecto.Api\\Neo_Inspecto.Api\\Controllers\\MastersMController.cs",
+              "RelativeToolTip": "Neo_Inspecto.Api\\Controllers\\MastersMController.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAAwLMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T12:44:22Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MastersMRepository.cs",
+              "DocumentMoniker": "D:\\Gobi\\NeoInspecto\\Web_Api\\Neo_Inspecto.Infrastructure\\Repository\\MastersMRepository.cs",
+              "RelativeDocumentMoniker": "..\\Neo_Inspecto.Infrastructure\\Repository\\MastersMRepository.cs",
+              "ToolTip": "D:\\Gobi\\NeoInspecto\\Web_Api\\Neo_Inspecto.Infrastructure\\Repository\\MastersMRepository.cs",
+              "RelativeToolTip": "..\\Neo_Inspecto.Infrastructure\\Repository\\MastersMRepository.cs",
+              "ViewState": "AgIAAOIAAAAAAAAAAAAAwPgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T12:42:57.368Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IMastersMRepository.cs",
+              "DocumentMoniker": "D:\\Gobi\\NeoInspecto\\Web_Api\\Neo_Inspecto.Application\\Interfaces\\IMastersMRepository.cs",
+              "RelativeDocumentMoniker": "..\\Neo_Inspecto.Application\\Interfaces\\IMastersMRepository.cs",
+              "ToolTip": "D:\\Gobi\\NeoInspecto\\Web_Api\\Neo_Inspecto.Application\\Interfaces\\IMastersMRepository.cs",
+              "RelativeToolTip": "..\\Neo_Inspecto.Application\\Interfaces\\IMastersMRepository.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAgwBcAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T12:41:51.978Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "InvitationController.cs",
+              "DocumentMoniker": "D:\\Gobi\\NeoInspecto\\Web_Api\\Neo_Inspecto.Api\\Neo_Inspecto.Api\\Controllers\\InvitationController.cs",
+              "RelativeDocumentMoniker": "Neo_Inspecto.Api\\Controllers\\InvitationController.cs",
+              "ToolTip": "D:\\Gobi\\NeoInspecto\\Web_Api\\Neo_Inspecto.Api\\Neo_Inspecto.Api\\Controllers\\InvitationController.cs",
+              "RelativeToolTip": "Neo_Inspecto.Api\\Controllers\\InvitationController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACEAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T14:55:12.193Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "InvitationRepository.cs",
+              "DocumentMoniker": "D:\\Gobi\\NeoInspecto\\Web_Api\\Neo_Inspecto.Infrastructure\\Repository\\InvitationRepository.cs",
+              "RelativeDocumentMoniker": "..\\Neo_Inspecto.Infrastructure\\Repository\\InvitationRepository.cs",
+              "ToolTip": "D:\\Gobi\\NeoInspecto\\Web_Api\\Neo_Inspecto.Infrastructure\\Repository\\InvitationRepository.cs",
+              "RelativeToolTip": "..\\Neo_Inspecto.Infrastructure\\Repository\\InvitationRepository.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAApwCQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T14:42:50.324Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IInvitationRepository.cs",
+              "DocumentMoniker": "D:\\Gobi\\NeoInspecto\\Web_Api\\Neo_Inspecto.Application\\Interfaces\\IInvitationRepository.cs",
+              "RelativeDocumentMoniker": "..\\Neo_Inspecto.Application\\Interfaces\\IInvitationRepository.cs",
+              "ToolTip": "D:\\Gobi\\NeoInspecto\\Web_Api\\Neo_Inspecto.Application\\Interfaces\\IInvitationRepository.cs",
+              "RelativeToolTip": "..\\Neo_Inspecto.Application\\Interfaces\\IInvitationRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T14:41:59.017Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AccountsMaster.cs",
+              "DocumentMoniker": "D:\\Gobi\\NeoInspecto\\Web_Api\\Neo_Inspecto.Core\\Entities\\AccountsMaster.cs",
+              "RelativeDocumentMoniker": "..\\Neo_Inspecto.Core\\Entities\\AccountsMaster.cs",
+              "ToolTip": "D:\\Gobi\\NeoInspecto\\Web_Api\\Neo_Inspecto.Core\\Entities\\AccountsMaster.cs",
+              "RelativeToolTip": "..\\Neo_Inspecto.Core\\Entities\\AccountsMaster.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAQwHUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T10:51:11.89Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IAccountMRepository.cs",
+              "DocumentMoniker": "D:\\Gobi\\NeoInspecto\\Web_Api\\Neo_Inspecto.Application\\Interfaces\\IAccountMRepository.cs",
+              "RelativeDocumentMoniker": "..\\Neo_Inspecto.Application\\Interfaces\\IAccountMRepository.cs",
+              "ToolTip": "D:\\Gobi\\NeoInspecto\\Web_Api\\Neo_Inspecto.Application\\Interfaces\\IAccountMRepository.cs",
+              "RelativeToolTip": "..\\Neo_Inspecto.Application\\Interfaces\\IAccountMRepository.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAowBgAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T08:17:02.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AccountMRepository.cs",
+              "DocumentMoniker": "D:\\Gobi\\NeoInspecto\\Web_Api\\Neo_Inspecto.Infrastructure\\Repository\\AccountMRepository.cs",
+              "RelativeDocumentMoniker": "..\\Neo_Inspecto.Infrastructure\\Repository\\AccountMRepository.cs",
+              "ToolTip": "D:\\Gobi\\NeoInspecto\\Web_Api\\Neo_Inspecto.Infrastructure\\Repository\\AccountMRepository.cs",
+              "RelativeToolTip": "..\\Neo_Inspecto.Infrastructure\\Repository\\AccountMRepository.cs",
+              "ViewState": "AgIAAO4AAAAAAAAAAADgv/0AAABoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T06:31:58.706Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AccountMController.cs",
+              "DocumentMoniker": "D:\\Gobi\\NeoInspecto\\Web_Api\\Neo_Inspecto.Api\\Neo_Inspecto.Api\\Controllers\\AccountMController.cs",
+              "RelativeDocumentMoniker": "Neo_Inspecto.Api\\Controllers\\AccountMController.cs",
+              "ToolTip": "D:\\Gobi\\NeoInspecto\\Web_Api\\Neo_Inspecto.Api\\Neo_Inspecto.Api\\Controllers\\AccountMController.cs",
+              "RelativeToolTip": "Neo_Inspecto.Api\\Controllers\\AccountMController.cs",
+              "ViewState": "AgIAANcBAAAAAAAAAAAiwOQBAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T07:36:53.92Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Gobi\\NeoInspecto\\Web_Api\\Neo_Inspecto.Api\\Neo_Inspecto.Api\\Program.cs",
+              "RelativeDocumentMoniker": "Neo_Inspecto.Api\\Program.cs",
+              "ToolTip": "D:\\Gobi\\NeoInspecto\\Web_Api\\Neo_Inspecto.Api\\Neo_Inspecto.Api\\Program.cs",
+              "RelativeToolTip": "Neo_Inspecto.Api\\Program.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAUwEoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T06:24:48.45Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MailServiceRepository.cs",
+              "DocumentMoniker": "D:\\Gobi\\NeoInspecto\\Web_Api\\Neo_Inspecto.Infrastructure\\Repository\\MailServiceRepo\\MailServiceRepository.cs",
+              "RelativeDocumentMoniker": "..\\Neo_Inspecto.Infrastructure\\Repository\\MailServiceRepo\\MailServiceRepository.cs",
+              "ToolTip": "D:\\Gobi\\NeoInspecto\\Web_Api\\Neo_Inspecto.Infrastructure\\Repository\\MailServiceRepo\\MailServiceRepository.cs",
+              "RelativeToolTip": "..\\Neo_Inspecto.Infrastructure\\Repository\\MailServiceRepo\\MailServiceRepository.cs",
+              "ViewState": "AgIAAJMAAAAAAAAAAAAowGQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T06:14:24.491Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MobileNotification.cs",
+              "DocumentMoniker": "D:\\Gobi\\NeoInspecto\\Web_Api\\Neo_Inspecto.Core\\Entities\\Notification\\MobileNotification.cs",
+              "RelativeDocumentMoniker": "..\\Neo_Inspecto.Core\\Entities\\Notification\\MobileNotification.cs",
+              "ToolTip": "D:\\Gobi\\NeoInspecto\\Web_Api\\Neo_Inspecto.Core\\Entities\\Notification\\MobileNotification.cs",
+              "RelativeToolTip": "..\\Neo_Inspecto.Core\\Entities\\Notification\\MobileNotification.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T06:13:18.302Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FirebaseNotificationService.cs",
+              "DocumentMoniker": "D:\\Gobi\\NeoInspecto\\Web_Api\\Neo_Inspecto.Infrastructure\\Repository\\Firebase\\FirebaseNotificationService.cs",
+              "RelativeDocumentMoniker": "..\\Neo_Inspecto.Infrastructure\\Repository\\Firebase\\FirebaseNotificationService.cs",
+              "ToolTip": "D:\\Gobi\\NeoInspecto\\Web_Api\\Neo_Inspecto.Infrastructure\\Repository\\Firebase\\FirebaseNotificationService.cs",
+              "RelativeToolTip": "..\\Neo_Inspecto.Infrastructure\\Repository\\Firebase\\FirebaseNotificationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T06:06:42.591Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Firebase.json",
+              "DocumentMoniker": "D:\\Gobi\\NeoInspecto\\Web_Api\\Neo_Inspecto.Api\\Neo_Inspecto.Api\\Firebase\\Firebase.json",
+              "RelativeDocumentMoniker": "Neo_Inspecto.Api\\Firebase\\Firebase.json",
+              "ToolTip": "D:\\Gobi\\NeoInspecto\\Web_Api\\Neo_Inspecto.Api\\Neo_Inspecto.Api\\Firebase\\Firebase.json",
+              "RelativeToolTip": "Neo_Inspecto.Api\\Firebase\\Firebase.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-19T06:04:44.161Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

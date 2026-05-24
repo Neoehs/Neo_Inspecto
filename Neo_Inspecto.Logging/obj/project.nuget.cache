@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "pP7IIs5jYaI=",
+  "success": true,
+  "projectFilePath": "D:\\Gobi\\NeoInspecto\\Web_Api\\Neo_Inspecto.Logging\\Neo_Inspecto.Logging.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\.Net Developer\\.nuget\\packages\\log4net\\3.3.1\\log4net.3.3.1.nupkg.sha512",
+    "C:\\Users\\.Net Developer\\.nuget\\packages\\microsoft.aspnetcore.http.features\\5.0.17\\microsoft.aspnetcore.http.features.5.0.17.nupkg.sha512",
+    "C:\\Users\\.Net Developer\\.nuget\\packages\\microsoft.extensions.primitives\\5.0.1\\microsoft.extensions.primitives.5.0.1.nupkg.sha512",
+    "C:\\Users\\.Net Developer\\.nuget\\packages\\system.configuration.configurationmanager\\4.5.0\\system.configuration.configurationmanager.4.5.0.nupkg.sha512",
+    "C:\\Users\\.Net Developer\\.nuget\\packages\\system.security.cryptography.protecteddata\\4.5.0\\system.security.cryptography.protecteddata.4.5.0.nupkg.sha512",
+    "C:\\Users\\.Net Developer\\.nuget\\packages\\system.security.permissions\\4.5.0\\system.security.permissions.4.5.0.nupkg.sha512"
+  ],
+  "logs": []
+}

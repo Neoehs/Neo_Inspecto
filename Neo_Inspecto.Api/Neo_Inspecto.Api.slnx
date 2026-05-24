@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="../Neo_Inspecto.Application/Neo_Inspecto.Application.csproj" />
+  <Project Path="../Neo_Inspecto.Core/Neo_Inspecto.Core.csproj" />
+  <Project Path="../Neo_Inspecto.Infrastructure/Neo_Inspecto.Infrastructure.csproj" />
+  <Project Path="../Neo_Inspecto.Logging/Neo_Inspecto.Logging.csproj" />
+  <Project Path="../Neo_Inspecto.Sql/Neo_Inspecto.Sql.csproj" />
+  <Project Path="../Neo_Inspecto.Test/Neo_Inspecto.Test.csproj" />
+  <Project Path="Neo_Inspecto.Api/Neo_Inspecto.Api.csproj" />
+</Solution>

@@ -1,0 +1,15 @@
+D:\Gobi\NeoInspecto\Web_Api\Neo_Inspecto.Application\bin\Debug\net10.0\Neo_Inspecto.Application.deps.json
+D:\Gobi\NeoInspecto\Web_Api\Neo_Inspecto.Application\bin\Debug\net10.0\Neo_Inspecto.Application.dll
+D:\Gobi\NeoInspecto\Web_Api\Neo_Inspecto.Application\bin\Debug\net10.0\Neo_Inspecto.Application.pdb
+D:\Gobi\NeoInspecto\Web_Api\Neo_Inspecto.Application\bin\Debug\net10.0\Neo_Inspecto.Core.dll
+D:\Gobi\NeoInspecto\Web_Api\Neo_Inspecto.Application\bin\Debug\net10.0\Neo_Inspecto.Core.pdb
+D:\Gobi\NeoInspecto\Web_Api\Neo_Inspecto.Application\obj\Debug\net10.0\Neo_Inspecto.Application.csproj.AssemblyReference.cache
+D:\Gobi\NeoInspecto\Web_Api\Neo_Inspecto.Application\obj\Debug\net10.0\Neo_Inspecto.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\Gobi\NeoInspecto\Web_Api\Neo_Inspecto.Application\obj\Debug\net10.0\Neo_Inspecto.Application.AssemblyInfoInputs.cache
+D:\Gobi\NeoInspecto\Web_Api\Neo_Inspecto.Application\obj\Debug\net10.0\Neo_Inspecto.Application.AssemblyInfo.cs
+D:\Gobi\NeoInspecto\Web_Api\Neo_Inspecto.Application\obj\Debug\net10.0\Neo_Inspecto.Application.csproj.CoreCompileInputs.cache
+D:\Gobi\NeoInspecto\Web_Api\Neo_Inspecto.Application\obj\Debug\net10.0\Neo_Insp.06A3247F.Up2Date
+D:\Gobi\NeoInspecto\Web_Api\Neo_Inspecto.Application\obj\Debug\net10.0\Neo_Inspecto.Application.dll
+D:\Gobi\NeoInspecto\Web_Api\Neo_Inspecto.Application\obj\Debug\net10.0\refint\Neo_Inspecto.Application.dll
+D:\Gobi\NeoInspecto\Web_Api\Neo_Inspecto.Application\obj\Debug\net10.0\Neo_Inspecto.Application.pdb
+D:\Gobi\NeoInspecto\Web_Api\Neo_Inspecto.Application\obj\Debug\net10.0\ref\Neo_Inspecto.Application.dll

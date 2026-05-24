@@ -1,0 +1,6 @@
+@Neo_Inspecto.Api_HostAddress = http://localhost:5220
+
+GET {{Neo_Inspecto.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
